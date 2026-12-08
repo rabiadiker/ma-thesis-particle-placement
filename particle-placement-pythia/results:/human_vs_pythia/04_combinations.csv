@@ -1,0 +1,693 @@
+VerbPart;tokens;human_split_tokens;human_split_pct;pythia_mean_p_split_pct;pythia_prefers_split_pct;agreement_pct;mean_preference;verb_forms_used
+pick up;254;25;9.8;8.1;5.5;93.3;-5.01;pick 131, picked 66, picking 41, picks 16
+set up;232;7;3.0;5.4;2.6;97.0;-5.59;set 172, setting 54, sets 6
+put on;193;67;34.7;35.9;37.8;75.1;-1.33;put 152, putting 31, puts 10
+put in;191;97;50.8;38.0;34.6;64.9;-0.91;put 150, putting 38, puts 3
+take up;116;8;6.9;5.6;4.3;92.2;-5.85;take 59, taking 26, takes 13, took 11, taken 7
+carry out;115;2;1.7;1.4;0.0;98.3;-8.57;carry 55, carrying 37, carried 18, carries 5
+take on;105;4;3.8;14.4;12.4;87.6;-4.61;take 58, taking 20, taken 12, took 10, takes 5
+take off;105;72;68.6;68.1;72.4;73.3;1.5;take 57, took 28, taking 15, taken 3, takes 2
+bring in;99;21;21.2;16.5;13.1;75.8;-2.95;bring 54, brought 23, bringing 17, brings 5
+take out;83;37;44.6;35.2;33.7;69.9;-1.16;take 49, took 13, taking 12, taken 6, takes 3
+put up;80;24;30.0;25.8;23.8;76.2;-2.39;put 63, putting 14, puts 3
+put down;76;36;47.4;53.3;57.9;65.8;0.15;put 66, putting 7, puts 3
+give up;75;0;0.0;1.8;0.0;100.0;-6.35;give 43, gave 15, giving 13, gives 3, given 1
+take over;72;3;4.2;5.7;4.2;94.4;-5.06;took 24, take 20, taking 10, takes 10, taken 8
+make up;62;12;19.4;24.9;17.7;82.3;-2.41;make 45, made 7, makes 6, making 4
+check out;61;2;3.3;2.6;0.0;96.7;-5.41;check 45, checking 11, checked 4, checks 1
+keep up;55;20;36.4;36.9;34.5;94.5;-1.39;keep 51, keeping 2, kept 2
+get in;55;51;92.7;67.6;69.1;65.5;1.28;get 29, got 12, getting 12, gets 2
+bring up;53;12;22.6;11.9;11.3;77.4;-3.96;bring 29, brought 12, bringing 11, brings 1
+get back;51;45;88.2;80.0;86.3;90.2;2.13;get 34, got 11, getting 4, gets 2
+get out;50;34;68.0;65.5;68.0;68.0;1.25;get 35, got 9, getting 4, gotten 2
+put out;48;17;35.4;31.2;27.1;66.7;-1.78;put 38, putting 10
+sort out;47;16;34.0;28.3;21.3;78.7;-2.49;sort 32, sorting 11, sorted 3, sorts 1
+work out;47;6;12.8;15.1;14.9;97.9;-6.06;work 30, working 15, worked 2
+find out;44;5;11.4;8.8;6.8;95.5;-7.53;find 37, finding 4, found 3
+build up;44;0;0.0;2.9;0.0;100.0;-5.91;build 18, building 17, builds 5, built 4
+take in;43;13;30.2;34.1;30.2;72.1;-1.46;take 25, taking 9, took 4, takes 4, taken 1
+open up;39;2;5.1;7.7;2.6;97.4;-4.89;open 20, opening 8, opened 7, opens 4
+pull out;39;11;28.2;22.8;17.9;79.5;-2.48;pull 21, pulled 9, pulling 8, pulls 1
+bring back;38;12;31.6;27.1;21.1;57.9;-1.63;bring 27, brought 8, brings 3
+turn off;38;10;26.3;17.9;13.2;76.3;-2.72;turn 27, turned 8, turning 3
+bring down;36;18;50.0;38.0;33.3;55.6;-0.93;bring 18, bringing 9, brought 7, brings 2
+send out;36;5;13.9;15.6;2.8;88.9;-2.51;send 12, sending 10, sent 10, sends 4
+turn on;35;12;34.3;29.7;11.4;65.7;-1.04;turn 21, turned 11, turning 2, turns 1
+take away;33;16;48.5;44.3;42.4;57.6;-0.38;take 15, took 9, taking 4, taken 3, takes 2
+set out;32;0;0.0;3.3;3.1;96.9;-7.74;set 15, sets 12, setting 5
+bring out;29;1;3.4;4.8;0.0;96.6;-4.72;bring 16, brought 7, brings 4, bringing 2
+fill out;28;0;0.0;0.9;0.0;100.0;-7.06;fill 18, filling 7, filled 3
+get off;27;26;96.3;76.7;77.8;81.5;3.23;get 16, got 9, getting 2
+point out;25;1;4.0;9.5;8.0;96.0;-6.38;pointing 8, pointed 8, point 6, points 3
+send in;23;6;26.1;45.3;47.8;60.9;-0.47;send 11, sent 6, sending 6
+pick out;23;2;8.7;15.5;8.7;91.3;-4.25;pick 14, picking 5, picked 4
+write down;23;6;26.1;24.2;17.4;91.3;-2.0;write 11, wrote 8, writing 4
+hold up;23;3;13.0;11.8;4.3;82.6;-4.52;holding 9, held 8, hold 6
+put off;22;6;27.3;41.9;45.5;63.6;-0.86;put 12, putting 6, puts 4
+take down;22;7;31.8;31.9;22.7;54.5;-1.39;take 12, took 6, takes 2, taking 2
+lay down;22;2;9.1;12.2;4.5;86.4;-4.37;laid 9, lay 8, laying 4, lays 1
+cut off;21;7;33.3;25.8;19.0;76.2;-2.11;cut 14, cutting 6, cuts 1
+keep down;21;20;95.2;95.2;100.0;95.2;4.78;keep 14, keeping 5, kept 2
+throw out;20;6;30.0;30.5;20.0;80.0;-1.4;throw 12, threw 5, throwing 1, throws 1, thrown 1
+try out;19;1;5.3;16.8;15.8;78.9;-3.29;try 10, trying 6, tried 3
+seek out;18;1;5.6;11.3;11.1;94.4;-4.7;seek 12, seeking 3, seeks 2, sought 1
+turn down;18;2;11.1;17.9;11.1;77.8;-4.98;turn 9, turned 5, turning 3, turns 1
+give out;17;2;11.8;7.2;5.9;94.1;-4.11;give 11, giving 4, gave 2
+figure out;17;0;0.0;12.4;11.8;88.2;-7.55;figure 11, figuring 3, figured 3
+send back;17;9;52.9;48.8;58.8;70.6;-0.37;send 8, sending 5, sent 3, sends 1
+make out;16;4;25.0;16.6;12.5;75.0;-3.27;make 9, making 5, made 2
+throw up;16;5;31.2;30.5;37.5;81.2;-2.69;threw 6, throws 4, throw 3, throwing 2, thrown 1
+throw in;16;4;25.0;39.8;37.5;75.0;-0.51;throw 8, threw 5, throwing 2, thrown 1
+speed up;16;3;18.8;19.5;18.8;100.0;-4.77;speed 11, speeding 3, speeds 2
+get down;16;15;93.8;87.1;87.5;81.2;3.5;get 7, got 6, getting 3
+put away;16;11;68.8;71.1;81.2;87.5;1.36;put 11, putting 5
+finish off;15;5;33.3;15.8;13.3;66.7;-2.94;finish 8, finished 7
+cut down;15;2;13.3;17.3;13.3;86.7;-2.93;cut 9, cutting 4, cuts 2
+pass on;14;2;14.3;15.0;7.1;92.9;-3.31;pass 8, passing 4, passed 2
+draw up;14;0;0.0;0.0;0.0;100.0;-9.31;draw 9, drawing 4, drew 1
+keep out;14;10;71.4;77.5;85.7;85.7;1.64;keep 9, keeping 4, kept 1
+sum up;14;0;0.0;3.7;0.0;100.0;-5.59;sum 4, summed 4, sums 4, summing 2
+pay off;14;1;7.1;3.2;0.0;92.9;-5.27;pay 9, paying 4, paid 1
+pull up;14;7;50.0;32.9;28.6;64.3;-1.55;pull 8, pulled 3, pulling 2, pulls 1
+call up;13;3;23.1;5.7;7.7;84.6;-5.34;called 5, call 5, calling 2, calls 1
+show off;13;2;15.4;11.2;0.0;84.6;-4.54;show 7, showed 3, shows 2, showing 1
+break up;13;1;7.7;6.4;0.0;92.3;-5.53;break 7, breaking 4, broke 2
+turn over;13;8;61.5;41.8;46.2;69.2;-0.8;turn 10, turned 2, turning 1
+cut out;13;6;46.2;38.1;38.5;61.5;-0.79;cut 11, cutting 1, cuts 1
+lay out;12;0;0.0;6.5;8.3;91.7;-5.07;lay 5, laying 3, laid 3, lays 1
+break down;12;1;8.3;19.2;16.7;91.7;-3.48;break 5, breaks 4, broken 1, broke 1, breaking 1
+take back;12;8;66.7;55.8;75.0;41.7;0.33;take 8, taking 2, takes 1, took 1
+ring up;12;1;8.3;21.5;25.0;83.3;-2.11;ring 5, rang 5, rings 1, rung 1
+roll up;12;3;25.0;5.0;0.0;75.0;-3.39;roll 6, rolled 3, rolling 3
+rule out;12;0;0.0;1.7;0.0;100.0;-8.57;rule 8, ruled 3, rules 1
+pull off;12;2;16.7;23.8;16.7;83.3;-3.75;pulled 8, pulling 3, pull 1
+pull in;12;4;33.3;37.7;50.0;50.0;-2.42;pull 6, pulling 4, pulled 2
+fill in;12;0;0.0;0.7;0.0;100.0;-6.22;fill 10, filling 1, filled 1
+clean up;12;0;0.0;7.2;0.0;100.0;-4.62;clean 7, cleaning 3, cleaned 1, cleans 1
+turn around;11;9;81.8;89.9;90.9;90.9;3.37;turn 5, turned 3, turning 3
+write off;11;2;18.2;38.3;36.4;63.6;-0.99;write 9, writes 1, writing 1
+sell off;11;0;0.0;1.0;0.0;100.0;-6.43;selling 6, sell 3, sold 2
+back up;11;0;0.0;5.5;0.0;100.0;-4.64;back 6, backing 2, backs 2, backed 1
+start off;11;2;18.2;16.3;9.1;72.7;-2.63;started 6, start 4, starting 1
+slow down;11;6;54.5;40.7;18.2;63.6;-0.78;slow 7, slowing 2, slows 1, slowed 1
+put back;11;5;45.5;55.1;54.5;72.7;0.32;put 7, putting 4
+wind up;10;0;0.0;13.5;10.0;90.0;-3.92;wind 9, winding 1
+hand out;10;0;0.0;2.0;0.0;100.0;-6.08;handing 6, handed 3, hands 1
+turn up;10;2;20.0;7.2;0.0;80.0;-3.54;turn 7, turning 3
+blow up;10;0;0.0;8.9;0.0;100.0;-4.92;blow 3, blew 3, blown 2, blowing 2
+kill off;10;2;20.0;20.6;10.0;90.0;-3.99;killing 5, kill 4, kills 1
+tie up;10;2;20.0;18.9;10.0;90.0;-2.84;tie 7, ties 2, tying 1
+leave out;10;3;30.0;22.0;20.0;90.0;-2.62;leave 7, left 1, leaving 1, leaves 1
+start up;10;3;30.0;9.8;0.0;70.0;-3.97;starting 6, start 4
+stir up;9;1;11.1;23.8;22.2;88.9;-2.58;stir 5, stirred 2, stirs 1, stirring 1
+clean out;9;1;11.1;4.2;0.0;88.9;-3.8;cleaning 4, cleaned 2, clean 2, cleans 1
+track down;9;1;11.1;26.3;11.1;77.8;-1.9;track 6, tracking 2, tracked 1
+pull down;9;8;88.9;54.4;55.6;66.7;0.31;pulling 4, pull 2, pulls 2, pulled 1
+close down;9;3;33.3;15.4;0.0;66.7;-2.78;close 5, closing 3, closes 1
+carry on;9;0;0.0;1.3;0.0;100.0;-6.22;carry 7, carried 1, carrying 1
+throw away;9;2;22.2;36.8;33.3;88.9;-1.03;throw 5, throwing 3, threw 1
+help out;8;4;50.0;39.5;50.0;100.0;-1.52;help 5, helping 3
+line up;8;1;12.5;0.9;0.0;87.5;-6.34;line 5, lined 1, lining 1, lines 1
+cover up;8;3;37.5;6.6;0.0;62.5;-4.71;cover 5, covering 2, covers 1
+bring on;8;1;12.5;15.2;12.5;100.0;-2.71;bring 5, brings 2, bringing 1
+follow up;8;1;12.5;13.9;12.5;100.0;-5.52;follow 5, following 2, followed 1
+pull back;8;6;75.0;55.6;50.0;75.0;0.37;pulled 3, pull 2, pulls 2, pulling 1
+clear up;8;0;0.0;13.3;0.0;100.0;-3.83;clear 7, clears 1
+write up;8;3;37.5;25.8;25.0;87.5;-2.31;write 5, writing 2, wrote 1
+kick off;8;1;12.5;39.2;37.5;75.0;-1.38;kick 4, kicked 2, kicks 2
+fill up;8;0;0.0;5.2;0.0;100.0;-3.65;filling 4, fill 3, fills 1
+mix up;7;1;14.3;21.5;14.3;100.0;-2.86;mix 4, mixing 3
+set off;7;1;14.3;7.5;0.0;85.7;-4.13;set 5, setting 2
+screw up;7;3;42.9;37.3;28.6;85.7;-1.62;screwing 4, screw 3
+stick out;7;5;71.4;52.3;57.1;57.1;0.07;stick 5, sticking 1, stuck 1
+wrap up;7;0;0.0;18.1;14.3;85.7;-4.22;wrap 4, wrapped 2, wrapping 1
+give back;7;7;100.0;65.7;71.4;71.4;0.96;give 5, giving 1, gave 1
+look up;7;1;14.3;20.9;14.3;100.0;-3.99;look 3, looked 2, looking 2
+gather up;7;0;0.0;2.5;0.0;100.0;-5.34;gathering 3, gathered 2, gather 1, gathers 1
+let out;7;1;14.3;12.4;0.0;85.7;-4.82;let 6, lets 1
+offer up;7;0;0.0;6.5;0.0;100.0;-6.27;offer 5, offering 1, offered 1
+break off;7;2;28.6;14.7;14.3;85.7;-2.9;break 4, broke 2, breaking 1
+pay out;7;1;14.3;4.3;0.0;85.7;-4.88;pay 4, paying 3
+push up;6;1;16.7;38.6;50.0;66.7;-0.67;push 4, pushes 1, pushing 1
+get over;6;6;100.0;28.5;0.0;0.0;-0.98;get 5, got 1
+free up;6;0;0.0;1.2;0.0;100.0;-6.71;free 4, freeing 2
+drive down;6;2;33.3;37.4;33.3;66.7;-0.86;drive 5, driving 1
+move around;6;4;66.7;58.7;66.7;66.7;0.9;move 3, moving 3
+get on;6;5;83.3;64.5;66.7;83.3;1.05;got 4, get 2
+weigh up;6;0;0.0;2.7;0.0;100.0;-5.85;weigh 6
+call in;6;0;0.0;2.4;0.0;100.0;-4.11;called 3, call 2, calls 1
+send over;6;0;0.0;72.0;83.3;16.7;1.23;sent 4, sending 2
+shut down;6;0;0.0;5.4;0.0;100.0;-3.72;shut 4, shutting 2
+keep in;6;6;100.0;77.2;83.3;83.3;2.08;keep 5, keeps 1
+hand over;6;0;0.0;6.7;0.0;100.0;-3.66;handed 3, handing 2, hands 1
+raise up;6;1;16.7;19.2;16.7;100.0;-2.88;raise 3, raised 2, raises 1
+lift up;6;3;50.0;25.8;33.3;16.7;-1.8;lifted 3, lift 2, lifting 1
+clear out;6;2;33.3;6.5;0.0;66.7;-3.55;clear 6
+beat up;6;1;16.7;15.4;0.0;83.3;-2.47;beat 4, beating 2
+play up;5;3;60.0;26.4;20.0;60.0;-3.94;play 3, played 2
+push out;5;2;40.0;48.1;40.0;100.0;0.06;push 3, pushing 2
+send off;5;2;40.0;57.2;60.0;80.0;0.14;send 3, sent 2
+print out;5;0;0.0;1.7;0.0;100.0;-5.13;print 3, printed 1, printing 1
+keep away;5;4;80.0;64.3;60.0;80.0;2.47;keep 3, keeps 1, keeping 1
+hold down;5;1;20.0;25.2;20.0;100.0;-1.87;hold 3, holding 1, held 1
+set down;5;3;60.0;44.4;60.0;60.0;-0.6;set 5
+fit in;5;4;80.0;23.8;20.0;40.0;-2.62;fit 5
+let in;5;2;40.0;59.6;80.0;60.0;0.34;let 3, letting 2
+let off;5;0;0.0;1.1;0.0;100.0;-4.74;let 5
+rack up;5;0;0.0;0.0;0.0;100.0;-11.03;racked 2, rack 2, racking 1
+roll out;5;0;0.0;18.2;0.0;100.0;-3.78;roll 3, rolled 2
+keep off;5;5;100.0;20.6;0.0;0.0;-1.88;keep 5
+run up;5;0;0.0;0.4;0.0;100.0;-7.89;ran 3, running 1, run 1
+mess up;5;0;0.0;1.8;0.0;100.0;-5.16;mess 2, messes 2, messed 1
+act out;5;1;20.0;0.1;0.0;80.0;-8.44;acting 2, acted 2, acts 1
+wipe out;5;0;0.0;0.5;0.0;100.0;-7.72;wipe 3, wiped 1, wiping 1
+call out;5;1;20.0;14.1;0.0;80.0;-2.37;called 4, call 1
+drop off;5;2;40.0;8.7;0.0;60.0;-3.36;drop 3, dropping 2
+cut up;5;0;0.0;8.9;0.0;100.0;-4.38;cut 3, cuts 1, cutting 1
+turn away;5;3;60.0;32.9;20.0;20.0;-0.98;turn 3, turning 2
+close off;5;0;0.0;7.0;0.0;100.0;-2.86;closed 2, close 2, closing 1
+turn in;5;0;0.0;5.6;0.0;100.0;-5.27;turned 4, turns 1
+add up;5;2;40.0;34.2;40.0;100.0;-3.34;add 2, adding 2, added 1
+poke out;4;0;0.0;16.7;0.0;100.0;-1.65;poking 2, pokes 2
+rip off;4;0;0.0;20.3;0.0;100.0;-2.46;ripping 2, ripped 2
+spell out;4;0;0.0;0.0;0.0;100.0;-11.89;spells 3, spell 1
+knock down;4;2;50.0;44.8;50.0;50.0;-0.39;knock 4
+wear out;4;2;50.0;6.2;0.0;50.0;-4.09;wear 2, wore 1, wearing 1
+beat out;4;0;0.0;18.8;25.0;75.0;-4.36;beat 3, beats 1
+divide up;4;0;0.0;2.3;0.0;100.0;-3.99;divide 3, dividing 1
+get up;4;4;100.0;94.1;100.0;100.0;3.69;get 2, getting 1, got 1
+tear up;4;0;0.0;2.6;0.0;100.0;-3.98;tearing 3, tear 1
+pack up;4;0;0.0;0.8;0.0;100.0;-5.18;pack 3, packing 1
+knock out;4;0;0.0;18.9;0.0;100.0;-1.73;knock 3, knocked 1
+head up;4;0;0.0;0.0;0.0;100.0;-9.17;head 2, headed 1, heads 1
+blow out;4;1;25.0;48.8;50.0;75.0;0.38;blow 2, blew 2
+thin out;4;1;25.0;4.8;0.0;75.0;-4.89;thin 2, thinning 1, thins 1
+add in;4;1;25.0;3.6;0.0;75.0;-4.15;add 4
+buy up;4;0;0.0;0.2;0.0;100.0;-7.13;buying 2, buy 2
+cut back;4;1;25.0;16.0;25.0;100.0;-4.67;cutting 2, cut 2
+call back;4;2;50.0;61.6;75.0;75.0;0.49;called 3, calling 1
+hold out;4;0;0.0;7.9;0.0;100.0;-3.32;held 2, holding 1, holds 1
+pay back;4;0;0.0;16.5;0.0;100.0;-2.86;pay 3, paying 1
+hang up;4;1;25.0;26.2;25.0;100.0;-1.54;hang 3, hangs 1
+switch off;4;0;0.0;7.2;0.0;100.0;-3.29;switch 2, switching 1, switched 1
+shoot down;4;0;0.0;22.9;25.0;75.0;-2.9;shot 2, shoot 1, shooting 1
+turn out;4;1;25.0;24.1;25.0;100.0;-6.44;turn 4
+show up;4;1;25.0;17.9;25.0;100.0;-3.09;show 3, shows 1
+stretch out;4;1;25.0;6.0;0.0;75.0;-4.26;stretch 3, stretching 1
+run off;4;2;50.0;18.7;0.0;50.0;-2.53;ran 2, run 2
+throw around;4;3;75.0;66.2;75.0;100.0;1.47;throw 3, throwing 1
+drive up;4;1;25.0;24.4;25.0;100.0;-2.47;drive 2, driven 1, drives 1
+single out;4;0;0.0;0.4;0.0;100.0;-7.01;single 3, singled 1
+drive out;4;1;25.0;46.5;50.0;75.0;-2.0;drive 4
+send down;4;2;50.0;49.0;25.0;75.0;-0.04;send 2, sent 2
+wake up;4;3;75.0;41.5;50.0;25.0;-1.24;wake 2, wakes 1, woke 1
+sell out;4;2;50.0;30.6;25.0;75.0;-1.29;sell 2, sold 2
+step up;4;0;0.0;1.3;0.0;100.0;-8.43;step 2, stepping 2
+let down;4;4;100.0;93.8;100.0;100.0;3.0;let 3, lets 1
+straighten up;3;1;33.3;64.0;66.7;0.0;0.64;straighten 2, straightened 1
+shell out;3;0;0.0;0.1;0.0;100.0;-9.45;shell 3
+shrug off;3;0;0.0;1.6;0.0;100.0;-4.48;shrugging 2, shrugs 1
+cheer up;3;1;33.3;20.1;33.3;100.0;-4.55;cheer 3
+lift out;3;1;33.3;51.6;66.7;66.7;-0.35;lift 3
+chase down;3;1;33.3;34.2;33.3;100.0;-1.08;chase 2, chased 1
+pay down;3;0;0.0;1.1;0.0;100.0;-4.59;paying 2, pay 1
+shut off;3;1;33.3;15.1;0.0;66.7;-3.27;shut 3
+shake off;3;0;0.0;0.7;0.0;100.0;-5.62;shake 2, shakes 1
+lock down;3;0;0.0;34.7;33.3;66.7;-1.05;locks 2, lock 1
+roll over;3;2;66.7;11.8;0.0;33.3;-2.17;roll 2, rolling 1
+lock up;3;0;0.0;18.5;0.0;100.0;-1.57;locking 2, lock 1
+patch up;3;0;0.0;0.7;0.0;100.0;-6.74;patched 2, patch 1
+read out;3;1;33.3;19.0;0.0;66.7;-4.07;read 3
+roll around;3;3;100.0;22.1;33.3;33.3;-2.27;roll 2, rolling 1
+kick up;3;0;0.0;7.1;0.0;100.0;-6.05;kicked 2, kicking 1
+lay off;3;0;0.0;23.5;33.3;66.7;-2.68;lay 2, lays 1
+carve out;3;0;0.0;0.1;0.0;100.0;-7.46;carve 3
+peel off;3;1;33.3;17.8;0.0;66.7;-2.42;peel 2, peeling 1
+run down;3;0;0.0;2.0;0.0;100.0;-6.35;running 2, run 1
+work up;3;1;33.3;33.3;33.3;100.0;-2.87;work 2, worked 1
+shut out;3;0;0.0;10.8;0.0;100.0;-2.15;shut 3
+use up;3;1;33.3;3.7;0.0;66.7;-3.38;using 2, use 1
+shore up;3;0;0.0;0.1;0.0;100.0;-8.6;shore 2, shoring 1
+run over;3;0;0.0;3.7;0.0;100.0;-3.66;run 2, runs 1
+strike out;3;0;0.0;28.3;33.3;66.7;-2.46;strike 2, struck 1
+keep on;3;2;66.7;87.4;100.0;66.7;2.61;keep 2, kept 1
+note down;3;0;0.0;0.1;0.0;100.0;-8.51;noted 2, note 1
+carry around;3;2;66.7;15.4;0.0;33.3;-2.32;carrying 2, carry 1
+chase up;3;1;33.3;4.5;0.0;66.7;-4.12;chasing 3
+stave off;3;0;0.0;0.1;0.0;100.0;-8.04;stave 3
+switch on;3;0;0.0;1.8;0.0;100.0;-5.02;switched 3
+tear down;3;1;33.3;3.6;0.0;66.7;-3.47;tear 2, tearing 1
+whip up;3;0;0.0;0.8;0.0;100.0;-6.1;whip 2, whipping 1
+prop up;3;0;0.0;15.4;0.0;100.0;-3.98;prop 1, propped 1, propping 1
+draw in;3;1;33.3;33.7;33.3;100.0;-2.98;draw 3
+finish up;3;1;33.3;32.7;33.3;100.0;-5.11;finished 1, finish 1, finishing 1
+play out;3;3;100.0;95.2;100.0;100.0;3.5;play 3
+bail out;3;1;33.3;32.7;33.3;33.3;-2.63;bail 2, bailed 1
+tidy up;3;0;0.0;0.5;0.0;100.0;-6.2;tidying 2, tidy 1
+drown out;3;0;0.0;3.4;0.0;100.0;-6.43;drown 2, drowns 1
+plug in;3;0;0.0;5.5;0.0;100.0;-4.6;plug 3
+play back;3;1;33.3;44.3;33.3;100.0;-0.08;play 3
+send away;3;3;100.0;62.3;66.7;66.7;0.61;sent 3
+dig out;3;0;0.0;25.3;33.3;66.7;-4.75;dig 1, dug 1, digging 1
+edge out;3;0;0.0;3.2;0.0;100.0;-4.25;edged 2, edging 1
+piss off;3;3;100.0;64.3;66.7;66.7;1.05;piss 3
+heat up;3;0;0.0;14.5;0.0;100.0;-1.81;heat 2, heating 1
+hammer out;3;0;0.0;22.9;33.3;66.7;-6.24;hammered 2, hammer 1
+spit out;3;0;0.0;10.6;0.0;100.0;-2.15;spits 1, spit 1, spat 1
+cross off;3;3;100.0;20.8;33.3;33.3;-3.13;cross 2, crossing 1
+write out;3;0;0.0;33.1;33.3;66.7;-1.35;write 2, writing 1
+turn back;3;1;33.3;19.7;0.0;66.7;-2.06;turn 3
+bring over;3;2;66.7;61.0;66.7;100.0;0.53;bring 2, brings 1
+pull over;3;2;66.7;55.0;66.7;100.0;0.47;pull 2, pulled 1
+put over;3;3;100.0;72.9;66.7;66.7;1.28;put 3
+settle down;3;2;66.7;49.5;33.3;66.7;0.12;settle 3
+pop off;3;1;33.3;88.5;100.0;33.3;2.48;pop 2, popped 1
+serve up;3;0;0.0;0.0;0.0;100.0;-8.52;serve 1, serves 1, serving 1
+carve up;2;0;0.0;0.8;0.0;100.0;-5.18;carving 2
+print off;2;0;0.0;13.7;0.0;100.0;-2.98;print 2
+press down;2;2;100.0;70.9;50.0;50.0;1.41;press 2
+pour out;2;0;0.0;49.7;50.0;50.0;-0.5;poured 1, pour 1
+burn down;2;1;50.0;9.7;0.0;50.0;-2.28;burned 1, burnt 1
+burn off;2;1;50.0;14.8;0.0;50.0;-3.01;burn 1, burning 1
+bring around;2;2;100.0;61.2;50.0;50.0;1.41;bring 2
+wind down;2;0;0.0;11.8;0.0;100.0;-4.0;wound 1, winding 1
+bump up;2;1;50.0;0.1;0.0;50.0;-7.38;bump 2
+mark off;2;0;0.0;0.6;0.0;100.0;-5.48;mark 1, marked 1
+stick in;2;2;100.0;22.4;0.0;0.0;-1.29;sticking 1, stuck 1
+bring off;2;0;0.0;29.3;50.0;50.0;-5.33;brought 1, bring 1
+roll down;2;1;50.0;14.5;0.0;50.0;-1.78;roll 1, rolled 1
+cast off;2;0;0.0;0.2;0.0;100.0;-6.77;casting 1, cast 1
+lop off;2;1;50.0;2.4;0.0;50.0;-4.21;lop 2
+win back;2;0;0.0;2.6;0.0;100.0;-4.46;win 2
+rip out;2;2;100.0;21.9;0.0;0.0;-1.36;ripped 2
+rake in;2;0;0.0;0.5;0.0;100.0;-9.71;rake 1, raked 1
+break out;2;0;0.0;1.7;0.0;100.0;-5.78;broke 1, breaks 1
+mop up;2;0;0.0;1.6;0.0;100.0;-4.21;mopped 1, mopping 1
+look over;2;0;0.0;0.3;0.0;100.0;-6.69;looking 1, look 1
+split up;2;1;50.0;5.9;0.0;50.0;-3.68;split 2
+pay up;2;1;50.0;0.7;0.0;50.0;-5.27;pay 2
+call off;2;2;100.0;8.8;0.0;0.0;-3.17;call 2
+phone up;2;1;50.0;36.5;50.0;100.0;-0.79;phoned 2
+sign off;2;0;0.0;0.4;0.0;100.0;-5.46;sign 2
+spread out;2;1;50.0;8.0;0.0;50.0;-2.58;spread 2
+blow off;2;1;50.0;25.6;50.0;100.0;-4.69;blow 1, blew 1
+pin down;2;0;0.0;22.6;0.0;100.0;-2.82;pin 1, pinning 1
+plan out;2;0;0.0;13.0;0.0;100.0;-2.28;plan 1, planned 1
+spread over;2;0;0.0;0.1;0.0;100.0;-8.99;spread 2
+weigh down;2;0;0.0;44.6;50.0;50.0;-0.93;weigh 1, weighing 1
+play off;2;2;100.0;1.3;0.0;0.0;-6.01;played 1, play 1
+squeeze in;2;0;0.0;0.2;0.0;100.0;-7.43;squeeze 2
+rent out;2;0;0.0;35.2;50.0;50.0;-1.53;renting 1, rents 1
+weed out;2;0;0.0;0.7;0.0;100.0;-5.93;weed 1, weeding 1
+sign up;2;0;0.0;4.0;0.0;100.0;-4.14;signed 1, sign 1
+buy back;2;0;0.0;24.7;0.0;100.0;-1.68;bought 1, buy 1
+notch up;2;0;0.0;0.0;0.0;100.0;-9.2;notched 2
+blurt out;2;1;50.0;40.7;50.0;100.0;-3.81;blurting 1, blurt 1
+start out;2;0;0.0;0.0;0.0;100.0;-9.44;starts 1, starting 1
+burn up;2;0;0.0;4.1;0.0;100.0;-3.16;burn 1, burned 1
+move out;2;2;100.0;49.5;50.0;50.0;-0.03;moving 2
+snuff out;2;0;0.0;2.8;0.0;100.0;-5.72;snuffed 2
+move in;2;1;50.0;32.0;50.0;100.0;-6.5;moving 1, move 1
+wash out;2;0;0.0;8.7;0.0;100.0;-2.38;wash 1, washing 1
+lead out;2;2;100.0;84.5;100.0;100.0;1.7;leads 2
+rough up;2;0;0.0;13.1;0.0;100.0;-2.52;rough 1, roughed 1
+grind out;2;0;0.0;0.1;0.0;100.0;-7.73;grind 2
+draw back;2;0;0.0;29.1;0.0;100.0;-0.91;drew 1, draws 1
+dole out;2;0;0.0;0.4;0.0;100.0;-7.34;doled 1, doling 1
+dish out;2;1;50.0;1.4;0.0;50.0;-4.54;dish 2
+dig up;2;0;0.0;0.2;0.0;100.0;-6.92;digging 1, dig 1
+talk over;2;0;0.0;11.4;0.0;100.0;-2.65;talking 1, talk 1
+talk out;2;0;0.0;0.3;0.0;100.0;-5.77;talk 2
+dial in;2;0;0.0;0.0;0.0;100.0;-9.49;dial 2
+scrape out;2;0;0.0;12.9;0.0;100.0;-4.26;scrape 2
+force down;2;1;50.0;61.9;100.0;50.0;0.5;force 1, forcing 1
+gun down;2;0;0.0;0.4;0.0;100.0;-5.68;gunned 2
+scrap off;2;2;100.0;26.1;0.0;0.0;-1.04;scraped 2
+hand back;2;1;50.0;23.3;0.0;50.0;-1.21;handing 1, hand 1
+hand in;2;0;0.0;0.9;0.0;100.0;-8.54;handed 1, hand 1
+conjure up;2;0;0.0;0.1;0.0;100.0;-10.13;conjures 1, conjure 1
+hire out;2;0;0.0;3.6;0.0;100.0;-3.85;hire 2
+close up;2;0;0.0;3.9;0.0;100.0;-3.28;closing 1, close 1
+talk up;2;0;0.0;3.9;0.0;100.0;-5.39;talk 2
+fold down;2;1;50.0;81.4;100.0;50.0;1.99;fold 2
+hold off;2;0;0.0;1.0;0.0;100.0;-5.41;holding 1, held 1
+throw off;2;2;100.0;44.2;50.0;50.0;-2.46;throw 1, throwing 1
+add on;2;0;0.0;13.5;0.0;100.0;-2.2;add 2
+edit out;2;1;50.0;73.8;100.0;50.0;1.2;edit 2
+fend off;2;0;0.0;0.8;0.0;100.0;-4.81;fended 1, fend 1
+ferret out;2;0;0.0;14.4;0.0;100.0;-4.3;ferret 2
+fight back;2;0;0.0;0.4;0.0;100.0;-6.59;fighting 1, fought 1
+average out;2;0;0.0;3.0;0.0;100.0;-4.11;average 2
+toughen up;2;0;0.0;4.6;0.0;100.0;-3.44;toughening 2
+throw down;2;0;0.0;3.9;0.0;100.0;-3.25;throw 1, thrown 1
+tear out;2;0;0.0;15.6;0.0;100.0;-4.35;tearing 1, tear 1
+throw back;2;1;50.0;90.0;100.0;50.0;2.25;throw 2
+drink up;2;0;0.0;2.0;0.0;100.0;-4.98;drunk 1, drink 1
+fix up;2;0;0.0;21.7;0.0;100.0;-3.05;fixing 2
+flag down;2;0;0.0;0.1;0.0;100.0;-6.66;flag 1, flags 1
+flatten out;2;0;0.0;26.8;50.0;50.0;-1.67;flattening 1, flattens 1
+flick up;2;1;50.0;70.8;100.0;50.0;0.91;flick 1, flicks 1
+flip off;2;0;0.0;16.1;0.0;100.0;-1.68;flipped 1, flip 1
+hold in;2;2;100.0;28.3;0.0;0.0;-1.09;hold 2
+cough up;2;1;50.0;35.5;50.0;100.0;-6.05;cough 1, coughing 1
+sweep up;2;0;0.0;1.1;0.0;100.0;-7.07;sweeping 1, swept 1
+chuck in;2;1;50.0;52.9;50.0;100.0;0.14;chuck 2
+kick out;2;1;50.0;71.2;100.0;50.0;1.12;kick 2
+close out;2;0;0.0;47.4;50.0;50.0;-1.33;close 2
+knock off;2;1;50.0;49.0;50.0;100.0;-0.17;knocking 1, knock 1
+knock over;2;0;0.0;5.6;0.0;100.0;-2.84;knocking 2
+strip out;2;0;0.0;34.1;50.0;50.0;-1.45;stripping 1, strip 1
+chew off;2;0;0.0;0.1;0.0;100.0;-7.01;chewed 2
+lay on;2;2;100.0;49.7;50.0;50.0;-0.02;lay 2
+strip off;2;1;50.0;81.6;100.0;50.0;1.82;stripped 1, strip 1
+leave on;2;2;100.0;92.2;100.0;100.0;2.71;leave 2
+vote off;2;2;100.0;76.3;100.0;100.0;1.2;vote 2
+liven up;2;1;50.0;36.6;50.0;100.0;-1.82;liven 2
+round off;2;2;100.0;48.8;50.0;50.0;-0.99;rounds 1, round 1
+load up;2;0;0.0;4.3;0.0;100.0;-4.35;load 2
+lock in;2;2;100.0;57.3;50.0;50.0;1.32;locks 1, lock 1
+lock out;2;2;100.0;59.5;50.0;50.0;0.74;locked 2
+type up;2;0;0.0;1.5;0.0;100.0;-5.12;typing 1, type 1
+push back;2;1;50.0;51.7;50.0;100.0;0.1;push 2
+jot down;2;1;50.0;12.2;0.0;50.0;-1.98;jotted 2
+suck up;2;0;0.0;2.7;0.0;100.0;-4.18;sucking 2
+wrap around;2;0;0.0;48.8;50.0;50.0;-2.27;wrap 2
+hook up;2;0;0.0;6.8;0.0;100.0;-3.56;hook 1, hooked 1
+stuff up;2;2;100.0;39.8;50.0;50.0;-1.2;stuffed 2
+clock up;2;0;0.0;1.7;0.0;100.0;-7.41;clocking 2
+keep back;2;2;100.0;76.6;100.0;100.0;1.35;keep 2
+send up;1;0;0.0;40.1;0.0;100.0;-0.4;send 1
+work on;1;1;100.0;2.5;0.0;0.0;-3.66;working 1
+work off;1;1;100.0;95.8;100.0;100.0;3.14;working 1
+wrestle down;1;0;0.0;85.4;100.0;0.0;1.77;wrestle 1
+shout off;1;1;100.0;95.6;100.0;100.0;3.08;shout 1
+shade off;1;0;0.0;12.6;0.0;100.0;-1.93;shading 1
+shift around;1;1;100.0;59.3;100.0;100.0;0.38;shift 1
+wolf down;1;0;0.0;0.0;0.0;100.0;-12.39;wolfed 1
+size up;1;0;0.0;0.0;0.0;100.0;-15.5;sizing 1
+shake up;1;0;0.0;0.0;0.0;100.0;-9.62;shaking 1
+wind back;1;0;0.0;0.4;0.0;100.0;-5.52;wind 1
+work in;1;1;100.0;3.9;0.0;0.0;-3.19;work 1
+sift out;1;0;0.0;0.0;0.0;100.0;-8.34;sift 1
+sketch out;1;0;0.0;0.1;0.0;100.0;-7.21;sketched 1
+wipe off;1;1;100.0;43.3;0.0;0.0;-0.27;wipe 1
+wrench up;1;0;0.0;7.2;0.0;100.0;-2.56;wrenching 1
+wipe up;1;0;0.0;0.2;0.0;100.0;-6.32;wipe 1
+wire up;1;1;100.0;88.4;100.0;100.0;2.03;wire 1
+serve out;1;0;0.0;41.6;0.0;100.0;-0.34;served 1
+shove in;1;1;100.0;84.3;100.0;100.0;1.68;shove 1
+write in;1;1;100.0;4.5;0.0;0.0;-3.06;writing 1
+shove up;1;0;0.0;7.8;0.0;100.0;-2.47;shoved 1
+shut up;1;1;100.0;15.5;0.0;0.0;-1.69;shutting 1
+sing out;1;1;100.0;99.9;100.0;100.0;6.98;singing 1
+write back;1;0;0.0;54.9;100.0;0.0;0.2;wrote 1
+show around;1;1;100.0;98.0;100.0;100.0;3.89;showing 1
+toss off;1;0;0.0;0.0;0.0;100.0;-9.43;tossing 1
+slide down;1;0;0.0;0.0;0.0;100.0;-12.99;sliding 1
+tug back;1;0;0.0;22.9;0.0;100.0;-1.22;tugged 1
+switch out;1;0;0.0;58.9;100.0;0.0;0.36;switched 1
+swirl around;1;1;100.0;92.2;100.0;100.0;2.47;swirl 1
+swipe off;1;1;100.0;71.6;100.0;100.0;0.93;swipe 1
+sweep down;1;0;0.0;5.9;0.0;100.0;-2.77;sweeping 1
+swap over;1;1;100.0;87.5;100.0;100.0;1.95;swap 1
+swallow up;1;0;0.0;0.3;0.0;100.0;-5.68;swallowing 1
+suck back;1;0;0.0;98.4;100.0;0.0;4.11;sucking 1
+stutter up;1;0;0.0;0.1;0.0;100.0;-6.63;stutters 1
+twink out;1;0;0.0;22.4;0.0;100.0;-1.24;twink 1
+type in;1;0;0.0;0.8;0.0;100.0;-4.88;type 1
+type out;1;0;0.0;4.9;0.0;100.0;-2.98;type 1
+strum out;1;0;0.0;2.3;0.0;100.0;-3.74;strum 1
+usher around;1;1;100.0;92.8;100.0;100.0;2.55;ushered 1
+strip down;1;1;100.0;56.0;100.0;100.0;0.24;stripped 1
+strike up;1;0;0.0;0.0;0.0;100.0;-9.59;struck 1
+switch over;1;0;0.0;72.1;100.0;0.0;0.95;switch 1
+trot out;1;0;0.0;0.8;0.0;100.0;-4.77;trot 1
+wait out;1;0;0.0;52.5;100.0;0.0;0.1;waiting 1
+trot off;1;0;0.0;71.1;100.0;0.0;0.9;trot 1
+toss around;1;1;100.0;98.4;100.0;100.0;4.11;tossing 1
+tip back;1;0;0.0;98.1;100.0;0.0;3.96;tips 1
+tie in;1;0;0.0;27.9;0.0;100.0;-0.95;tie 1
+tie back;1;0;0.0;61.4;100.0;0.0;0.47;tie 1
+toss out;1;0;0.0;1.9;0.0;100.0;-3.94;tossed 1
+touch off;1;0;0.0;0.0;0.0;100.0;-12.98;touching 1
+touch up;1;0;0.0;23.0;0.0;100.0;-1.21;touch 1
+trace back;1;0;0.0;9.6;0.0;100.0;-2.25;tracing 1
+tear off;1;1;100.0;58.4;100.0;100.0;0.34;tore 1
+trace down;1;0;0.0;17.5;0.0;100.0;-1.55;trace 1
+trace out;1;0;0.0;0.0;0.0;100.0;-7.93;trace 1
+track out;1;0;0.0;1.7;0.0;100.0;-4.07;track 1
+trade in;1;0;0.0;2.1;0.0;100.0;-3.84;trade 1
+trek around;1;0;0.0;0.0;0.0;100.0;-12.64;trek 1
+trip up;1;1;100.0;89.2;100.0;100.0;2.11;tripping 1
+usher in;1;0;0.0;0.0;0.0;100.0;-9.6;usher 1
+strike down;1;0;0.0;26.1;0.0;100.0;-1.04;strike 1
+whittle down;1;0;0.0;8.3;0.0;100.0;-2.4;whittled 1
+spread around;1;1;100.0;94.0;100.0;100.0;2.76;spreading 1
+spin out;1;0;0.0;11.5;0.0;100.0;-2.04;spin 1
+spill out;1;1;100.0;12.4;0.0;0.0;-1.96;spilling 1
+whip off;1;0;0.0;7.7;0.0;100.0;-2.49;whips 1
+sound out;1;0;0.0;0.0;0.0;100.0;-12.28;sound 1
+whip out;1;0;0.0;0.8;0.0;100.0;-4.83;whipped 1
+snatch up;1;0;0.0;0.1;0.0;100.0;-6.89;snatched 1
+snap up;1;0;0.0;0.0;0.0;100.0;-9.25;snapping 1
+smooth over;1;0;0.0;0.0;0.0;100.0;-7.96;smooth 1
+smash up;1;0;0.0;54.3;100.0;0.0;0.17;smash 1
+smarten up;1;0;0.0;40.2;0.0;100.0;-0.4;smartened 1
+slow up;1;0;0.0;25.4;0.0;100.0;-1.08;slow 1
+slide out;1;0;0.0;18.6;0.0;100.0;-1.47;sliding 1
+whisk up;1;0;0.0;0.2;0.0;100.0;-6.42;whisks 1
+whistle back;1;0;0.0;27.8;0.0;100.0;-0.95;whistled 1
+slide off;1;0;0.0;26.5;0.0;100.0;-1.02;slide 1
+spout out;1;0;0.0;0.0;0.0;100.0;-7.82;spouted 1
+spruce up;1;0;0.0;4.0;0.0;100.0;-3.19;spruced 1
+stress over;1;0;0.0;0.9;0.0;100.0;-4.7;stress 1
+squash in;1;0;0.0;1.3;0.0;100.0;-4.35;squash 1
+straighten out;1;0;0.0;0.2;0.0;100.0;-6.09;straighten 1
+store back;1;1;100.0;60.3;100.0;100.0;0.42;store 1
+stock up;1;0;0.0;9.2;0.0;100.0;-2.29;stock 1
+warm up;1;0;0.0;1.0;0.0;100.0;-4.62;warms 1
+stir in;1;0;0.0;0.1;0.0;100.0;-6.59;stir 1
+stink up;1;0;0.0;1.8;0.0;100.0;-3.98;stinking 1
+wash over;1;0;0.0;0.8;0.0;100.0;-4.82;washes 1
+wash up;1;0;0.0;1.2;0.0;100.0;-4.41;washes 1
+toss in;1;0;0.0;66.3;100.0;0.0;0.68;toss 1
+steer up;1;1;100.0;69.2;100.0;100.0;0.81;steer 1
+wave on;1;1;100.0;34.9;0.0;0.0;-0.62;waves 1
+wear down;1;1;100.0;0.4;0.0;0.0;-5.6;wears 1
+start over;1;1;100.0;77.3;100.0;100.0;1.23;starts 1
+stagger up;1;0;0.0;1.1;0.0;100.0;-4.54;staggered 1
+stack up;1;0;0.0;3.4;0.0;100.0;-3.33;stack 1
+stick down;1;1;100.0;98.7;100.0;100.0;4.31;sticks 1
+pass over;1;0;0.0;30.3;0.0;100.0;-0.83;passed 1
+send around;1;1;100.0;96.6;100.0;100.0;3.36;send 1
+face down;1;0;0.0;0.3;0.0;100.0;-5.72;face 1
+eat up;1;0;0.0;2.7;0.0;100.0;-3.58;eat 1
+dry up;1;0;0.0;0.0;0.0;100.0;-10.44;dried 1
+drop up;1;1;100.0;98.2;100.0;100.0;4.01;dropped 1
+drop in;1;1;100.0;0.4;0.0;0.0;-5.45;drop 1
+drive in;1;1;100.0;99.3;100.0;100.0;4.92;drive 1
+dress up;1;0;0.0;0.2;0.0;100.0;-6.23;dress 1
+dredge up;1;0;0.0;1.2;0.0;100.0;-4.44;dredge 1
+draw out;1;0;0.0;2.2;0.0;100.0;-3.78;draw 1
+drain off;1;0;0.0;9.7;0.0;100.0;-2.23;draining 1
+drag in;1;0;0.0;3.3;0.0;100.0;-3.38;dragging 1
+drag around;1;0;0.0;90.2;100.0;0.0;2.22;dragging 1
+dog down;1;1;100.0;84.8;100.0;100.0;1.72;dogged 1
+dash off;1;0;0.0;0.0;0.0;100.0;-13.1;dash 1
+dampen down;1;0;0.0;0.0;0.0;100.0;-9.68;dampening 1
+curl up;1;1;100.0;22.2;0.0;0.0;-1.25;curling 1
+cull out;1;0;0.0;0.4;0.0;100.0;-5.61;culling 1
+cross out;1;1;100.0;87.0;100.0;100.0;1.91;cross 1
+crank up;1;0;0.0;1.3;0.0;100.0;-4.36;cranked 1
+crank out;1;0;0.0;8.5;0.0;100.0;-2.38;crank 1
+count up;1;0;0.0;10.2;0.0;100.0;-2.17;counts 1
+cordon off;1;0;0.0;0.6;0.0;100.0;-5.18;cordoned 1
+cool off;1;0;0.0;0.3;0.0;100.0;-5.83;cooling 1
+cook up;1;0;0.0;0.1;0.0;100.0;-7.22;cooking 1
+edit up;1;0;0.0;0.1;0.0;100.0;-6.61;edit 1
+fake up;1;0;0.0;2.3;0.0;100.0;-3.73;faked 1
+sell back;1;1;100.0;32.8;0.0;0.0;-0.72;sell 1
+feel out;1;1;100.0;98.9;100.0;100.0;4.54;feeling 1
+gross out;1;1;100.0;69.4;100.0;100.0;0.82;grosses 1
+graft out;1;0;0.0;3.5;0.0;100.0;-3.31;grafted 1
+grab up;1;0;0.0;9.5;0.0;100.0;-2.26;grabbed 1
+gobble up;1;0;0.0;6.3;0.0;100.0;-2.69;gobbles 1
+give over;1;1;100.0;29.0;0.0;0.0;-0.9;gave 1
+fuck up;1;0;0.0;7.0;0.0;100.0;-2.58;fuck 1
+force out;1;0;0.0;67.8;100.0;0.0;0.74;force 1
+fold up;1;0;0.0;13.0;0.0;100.0;-1.9;fold 1
+float over;1;0;0.0;0.0;0.0;100.0;-7.71;floating 1
+flip on;1;0;0.0;57.0;100.0;0.0;0.28;flip 1
+fling on;1;1;100.0;42.2;0.0;0.0;-0.31;flinging 1
+flick over;1;1;100.0;6.7;0.0;0.0;-2.64;flicking 1
+fit out;1;0;0.0;0.4;0.0;100.0;-5.51;fitted 1
+fish up;1;0;0.0;9.5;0.0;100.0;-2.25;fished 1
+fish out;1;0;0.0;0.0;0.0;100.0;-9.09;fished 1
+fire over;1;0;0.0;3.8;0.0;100.0;-3.24;fired 1
+fire off;1;0;0.0;12.5;0.0;100.0;-1.95;fired 1
+fire around;1;0;0.0;62.0;100.0;0.0;0.49;firing 1
+finish out;1;0;0.0;6.3;0.0;100.0;-2.7;finish 1
+filter out;1;0;0.0;57.8;100.0;0.0;0.32;filter 1
+fight out;1;0;0.0;1.1;0.0;100.0;-4.54;fought 1
+fight off;1;0;0.0;0.0;0.0;100.0;-9.77;fought 1
+feel up;1;1;100.0;0.9;0.0;0.0;-4.71;feel 1
+cock up;1;0;0.0;0.0;0.0;100.0;-8.21;cocking 1
+clutter up;1;1;100.0;89.0;100.0;100.0;2.1;clutter 1
+clog up;1;0;0.0;0.0;0.0;100.0;-8.52;clog 1
+clear off;1;0;0.0;4.0;0.0;100.0;-3.17;clear 1
+brush down;1;0;0.0;10.4;0.0;100.0;-2.16;brushes 1
+brighten up;1;0;0.0;0.1;0.0;100.0;-7.47;brightened 1
+brew up;1;0;0.0;0.1;0.0;100.0;-6.6;brewed 1
+break in;1;1;100.0;9.4;0.0;0.0;-2.27;breaking 1
+bowl over;1;1;100.0;99.9;100.0;100.0;7.19;bowl 1
+bowl out;1;1;100.0;84.4;100.0;100.0;1.69;bowl 1
+blot out;1;0;0.0;2.5;0.0;100.0;-3.66;blotted 1
+block up;1;0;0.0;0.2;0.0;100.0;-6.15;block 1
+block off;1;1;100.0;1.1;0.0;0.0;-4.5;block 1
+blast out;1;0;0.0;0.2;0.0;100.0;-6.46;blasted 1
+blank out;1;0;0.0;0.2;0.0;100.0;-6.04;blank 1
+bite off;1;1;100.0;7.0;0.0;0.0;-2.58;bit 1
+bend in;1;1;100.0;62.7;100.0;100.0;0.52;bends 1
+bend down;1;1;100.0;88.5;100.0;100.0;2.04;bend 1
+belt out;1;0;0.0;0.0;0.0;100.0;-12.16;belts 1
+belch out;1;0;0.0;0.2;0.0;100.0;-6.06;belch 1
+beckon in;1;1;100.0;95.8;100.0;100.0;3.12;beckons 1
+beat off;1;0;0.0;0.1;0.0;100.0;-7.45;beat 1
+barf up;1;0;0.0;0.0;0.0;100.0;-9.19;barfing 1
+bang over;1;0;0.0;3.7;0.0;100.0;-3.26;banging 1
+bang off;1;0;0.0;4.8;0.0;100.0;-3.0;banged 1
+bang in;1;0;0.0;41.3;0.0;100.0;-0.35;bangs 1
+ask out;1;1;100.0;81.5;100.0;100.0;1.48;ask 1
+brush out;1;0;0.0;81.3;100.0;0.0;1.47;brush 1
+brush over;1;0;0.0;71.4;100.0;0.0;0.91;brush 1
+bubble out;1;0;0.0;3.1;0.0;100.0;-3.44;bubbles 1
+change around;1;1;100.0;96.5;100.0;100.0;3.31;change 1
+claw back;1;0;0.0;2.7;0.0;100.0;-3.6;claw 1
+churn out;1;0;0.0;0.0;0.0;100.0;-10.7;churn 1
+chuck around;1;1;100.0;98.1;100.0;100.0;3.96;chucking 1
+chop up;1;0;0.0;47.9;0.0;100.0;-0.09;chopped 1
+chop down;1;0;0.0;7.6;0.0;100.0;-2.5;chopping 1
+check up;1;0;0.0;50.8;100.0;0.0;0.03;check 1
+check off;1;0;0.0;0.0;0.0;100.0;-9.05;checked 1
+chase off;1;0;0.0;5.8;0.0;100.0;-2.78;chases 1
+chase back;1;1;100.0;98.2;100.0;100.0;4.02;chase 1
+change over;1;0;0.0;40.4;0.0;100.0;-0.39;change 1
+cast out;1;0;0.0;0.0;0.0;100.0;-9.03;cast 1
+build out;1;0;0.0;6.1;0.0;100.0;-2.74;build 1
+cast down;1;0;0.0;96.5;100.0;0.0;3.33;cast 1
+cart out;1;0;0.0;24.4;0.0;100.0;-1.13;carting 1
+carry up;1;0;0.0;70.9;100.0;0.0;0.89;carry 1
+carry off;1;0;0.0;50.8;100.0;0.0;0.03;carried 1
+cap off;1;0;0.0;0.1;0.0;100.0;-7.33;cap 1
+calm down;1;1;100.0;99.8;100.0;100.0;6.23;calm 1
+buy out;1;0;0.0;0.0;0.0;100.0;-13.41;bought 1
+buy off;1;0;0.0;12.7;0.0;100.0;-1.93;buying 1
+burst up;1;0;0.0;58.3;100.0;0.0;0.33;burst 1
+burn out;1;0;0.0;29.9;0.0;100.0;-0.85;burn 1
+gross up;1;0;0.0;0.0;0.0;100.0;-10.0;gross 1
+hack down;1;0;0.0;14.1;0.0;100.0;-1.81;hacks 1
+hack off;1;0;0.0;41.4;0.0;100.0;-0.35;hacks 1
+peg back;1;0;0.0;78.5;100.0;0.0;1.29;peg 1
+rack over;1;1;100.0;97.9;100.0;100.0;3.85;racking 1
+queue up;1;0;0.0;14.8;0.0;100.0;-1.75;queue 1
+put around;1;1;100.0;95.8;100.0;100.0;3.14;put 1
+push over;1;1;100.0;23.8;0.0;0.0;-1.16;push 1
+push off;1;1;100.0;11.3;0.0;0.0;-2.06;pushed 1
+push around;1;1;100.0;96.9;100.0;100.0;3.44;pushing 1
+pull on;1;0;0.0;0.5;0.0;100.0;-5.32;pull 1
+pull around;1;1;100.0;12.4;0.0;0.0;-1.96;pull 1
+prune back;1;0;0.0;0.0;0.0;100.0;-7.67;prune 1
+pour in;1;1;100.0;73.2;100.0;100.0;1.01;pour 1
+pound out;1;0;0.0;0.0;0.0;100.0;-10.03;pounded 1
+position up;1;1;100.0;18.2;0.0;0.0;-1.51;position 1
+pop up;1;1;100.0;14.8;0.0;0.0;-1.75;pops 1
+polish up;1;0;0.0;0.2;0.0;100.0;-6.24;polish 1
+poke in;1;1;100.0;55.7;100.0;100.0;0.23;poking 1
+point up;1;0;0.0;0.6;0.0;100.0;-5.15;pointing 1
+pluck up;1;1;100.0;0.0;0.0;0.0;-12.72;plucked 1
+plot out;1;0;0.0;2.6;0.0;100.0;-3.63;plot 1
+play over;1;0;0.0;45.7;0.0;100.0;-0.17;play 1
+play down;1;0;0.0;0.0;0.0;100.0;-9.11;play 1
+piss out;1;0;0.0;97.4;100.0;0.0;3.64;pissing 1
+pin back;1;1;100.0;96.1;100.0;100.0;3.2;pinned 1
+pick off;1;0;0.0;0.1;0.0;100.0;-6.69;picked 1
+ramp up;1;0;0.0;0.2;0.0;100.0;-6.12;ramp 1
+read over;1;1;100.0;14.1;0.0;0.0;-1.81;read 1
+rile up;1;0;0.0;0.8;0.0;100.0;-4.88;rile 1
+scale up;1;0;0.0;2.7;0.0;100.0;-3.6;scaling 1
+screw on;1;0;0.0;24.5;0.0;100.0;-1.13;screwing 1
+screw in;1;0;0.0;13.1;0.0;100.0;-1.9;screw 1
+screech down;1;1;100.0;99.7;100.0;100.0;5.86;screeching 1
+scream out;1;0;0.0;1.5;0.0;100.0;-4.16;screams 1
+scrape up;1;0;0.0;0.6;0.0;100.0;-5.11;scrape 1
+scoop out;1;0;0.0;6.7;0.0;100.0;-2.63;scoop 1
+scoop back;1;0;0.0;12.6;0.0;100.0;-1.94;scoops 1
+scare off;1;0;0.0;0.7;0.0;100.0;-5.02;scare 1
+scar up;1;0;0.0;4.2;0.0;100.0;-3.12;scaring 1
+scar off;1;0;0.0;5.7;0.0;100.0;-2.81;scares 1
+scale down;1;0;0.0;2.8;0.0;100.0;-3.53;scale 1
+ring out;1;0;0.0;0.0;0.0;100.0;-7.71;ring 1
+scale back;1;0;0.0;1.2;0.0;100.0;-4.42;scale 1
+saw up;1;0;0.0;17.9;0.0;100.0;-1.52;saws 1
+saw off;1;1;100.0;7.4;0.0;0.0;-2.52;saw 1
+rush out;1;0;0.0;2.3;0.0;100.0;-3.73;rush 1
+run out;1;0;0.0;0.0;0.0;100.0;-7.63;ran 1
+rub off;1;0;0.0;18.2;0.0;100.0;-1.5;rub 1
+rub in;1;1;100.0;48.9;0.0;0.0;-0.04;rub 1
+rouse up;1;1;100.0;83.3;100.0;100.0;1.61;rouse 1
+round up;1;0;0.0;0.0;0.0;100.0;-8.61;rounding 1
+round out;1;0;0.0;1.6;0.0;100.0;-4.11;round 1
+perk up;1;0;0.0;1.0;0.0;100.0;-4.57;perked 1
+pat off;1;0;0.0;6.1;0.0;100.0;-2.74;pat 1
+hand down;1;0;0.0;0.1;0.0;100.0;-6.99;handed 1
+pat down;1;0;0.0;99.4;100.0;0.0;5.19;pat 1
+lend out;1;0;0.0;52.4;100.0;0.0;0.1;lends 1
+leave off;1;1;100.0;98.4;100.0;100.0;4.1;left 1
+leave down;1;0;0.0;71.8;100.0;0.0;0.93;leave 1
+lease out;1;0;0.0;0.8;0.0;100.0;-4.87;lease 1
+lace up;1;0;0.0;0.0;0.0;100.0;-8.98;laced 1
+kick in;1;1;100.0;83.6;100.0;100.0;1.63;kicked 1
+keep around;1;1;100.0;72.4;100.0;100.0;0.96;keep 1
+jazz up;1;0;0.0;0.9;0.0;100.0;-4.75;jazzing 1
+jam up;1;0;0.0;18.4;0.0;100.0;-1.49;jam 1
+jack up;1;0;0.0;2.2;0.0;100.0;-3.77;jack 1
+jack in;1;1;100.0;12.6;0.0;0.0;-1.93;jacked 1
+iron out;1;0;0.0;0.1;0.0;100.0;-7.25;ironing 1
+invite around;1;1;100.0;99.1;100.0;100.0;4.74;invite 1
+hush up;1;0;0.0;5.6;0.0;100.0;-2.82;hush 1
+hold over;1;1;100.0;1.2;0.0;0.0;-4.43;hold 1
+hold back;1;0;0.0;0.5;0.0;100.0;-5.28;hold 1
+hire on;1;1;100.0;0.4;0.0;0.0;-5.55;hire 1
+hew out;1;0;0.0;0.1;0.0;100.0;-7.16;hewing 1
+help up;1;1;100.0;33.7;0.0;0.0;-0.68;helped 1
+help down;1;1;100.0;69.8;100.0;100.0;0.84;help 1
+haul out;1;0;0.0;16.1;0.0;100.0;-1.65;haul 1
+hash out;1;0;0.0;0.0;0.0;100.0;-9.69;hashed 1
+hang out;1;0;0.0;95.5;100.0;0.0;3.05;hang 1
+level up;1;0;0.0;63.3;100.0;0.0;0.54;level 1
+licence out;1;1;100.0;21.7;0.0;0.0;-1.28;licence 1
+lie down;1;1;100.0;93.6;100.0;100.0;2.68;lie 1
+move back;1;0;0.0;1.7;0.0;100.0;-4.07;moved 1
+pass out;1;0;0.0;0.4;0.0;100.0;-5.5;passing 1
+part out;1;0;0.0;0.0;0.0;100.0;-12.17;parting 1
+paint over;1;0;0.0;1.1;0.0;100.0;-4.54;painted 1
+pack out;1;0;0.0;0.8;0.0;100.0;-4.77;pack 1
+order up;1;0;0.0;4.1;0.0;100.0;-3.14;ordering 1
+offer around;1;0;0.0;65.1;100.0;0.0;0.62;offered 1
+nail down;1;0;0.0;2.2;0.0;100.0;-3.8;nail 1
+mull over;1;0;0.0;0.1;0.0;100.0;-6.94;mulling 1
+muck up;1;0;0.0;2.4;0.0;100.0;-3.69;mucking 1
+muck out;1;0;0.0;0.4;0.0;100.0;-5.47;mucking 1
+mix in;1;0;0.0;1.6;0.0;100.0;-4.15;mix 1
+lift down;1;0;0.0;6.6;0.0;100.0;-2.66;lifted 1
+mess down;1;1;100.0;43.3;0.0;0.0;-0.27;messed 1
+mark up;1;0;0.0;0.1;0.0;100.0;-7.49;mark 1
+map out;1;0;0.0;0.0;0.0;100.0;-12.1;mapping 1
+lug around;1;1;100.0;91.3;100.0;100.0;2.35;lugging 1
+lower down;1;0;0.0;34.8;0.0;100.0;-0.63;lower 1
+loosen up;1;0;0.0;1.2;0.0;100.0;-4.39;loosen 1
+log in;1;0;0.0;30.3;0.0;100.0;-0.83;log 1
+load in;1;1;100.0;62.9;100.0;100.0;0.53;load 1
+load back;1;1;100.0;88.6;100.0;100.0;2.05;loads 1
+link up;1;0;0.0;8.6;0.0;100.0;-2.36;link 1
+yield up;1;0;0.0;0.1;0.0;100.0;-6.96;yield 1
