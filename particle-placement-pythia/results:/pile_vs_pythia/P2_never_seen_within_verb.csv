@@ -1,0 +1,5 @@
+factor,prediction,pythia_verbs,pythia_%,pythia_p,human_verbs,human_%,human_p
+object length,short (1-2 words) more split than long (3-6 words),57 of 65,87.7,< .001,27 of 40,67.5,0.038
+definiteness,def more split than indef,64 of 82,78.0,< .001,31 of 40,77.5,< .001
+concreteness,Concrete more split than Nonconcrete,56 of 76,73.7,< .001,40 of 49,81.6,< .001
+compositionality,compositional more split than non-compositional,29 of 41,70.7,0.012,24 of 30,80.0,0.001

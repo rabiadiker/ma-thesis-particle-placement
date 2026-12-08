@@ -1,0 +1,11 @@
+measure,value
+tokens,5074
+phrasal verbs,692
+humans split (%),26.3
+Pythia prefers split (%),22.4
+Pythia mean p_split (%),24.4
+agreement Pythia-human (%),82.5
+agreement 95% CI,81.4-83.5
+baseline: always joined (%),73.7
+"baseline: other tokens of the same verb, majority (%)",78.7
+"baseline: short object split, long joined (%)",56.9

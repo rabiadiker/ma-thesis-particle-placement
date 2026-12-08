@@ -1,0 +1,6 @@
+exposure_band,tokens,agreement_pythia_human_%,pythia_follows_input_majority_%,speakers_follow_input_majority_%
+0 (never seen),2051,87.3,,
+1-9,714,79.3,,
+10-99,820,77.2,82.1,80.7
+100-999,753,80.1,82.6,81.8
+1000+,736,80.6,85.6,81.9

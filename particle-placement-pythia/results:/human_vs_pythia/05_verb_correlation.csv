@@ -1,0 +1,5 @@
+min_tokens_per_verb,phrasal_verbs,tokens_covered,spearman_rho,p
+1,692,5074,0.61,< .001
+5,169,4212,0.82,< .001
+10,100,3769,0.9,< .001
+20,50,3111,0.95,< .001

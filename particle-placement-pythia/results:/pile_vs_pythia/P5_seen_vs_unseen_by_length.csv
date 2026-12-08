@@ -1,0 +1,11 @@
+object_length,wording_in_pile,tokens,speakers_split_%,pythia_mean_share_split_%,pythia_minus_speakers,agreement_%,majority_guess_%
+1 word,seen,570,41.4,37.6,-3.8,79.5,58.6
+1 word,never seen,93,24.7,23.3,-1.4,76.3,75.3
+2 words,seen,1853,36.6,33.9,-2.7,76.7,63.4
+2 words,never seen,447,26.4,21.7,-4.7,79.2,73.6
+3 words,seen,407,24.6,22.8,-1.8,83.5,75.4
+3 words,never seen,561,18.5,16.8,-1.7,85.9,81.5
+4-5 words,seen,168,8.3,9.7,1.4,94.0,91.7
+4-5 words,never seen,710,7.7,9.3,1.6,91.3,92.3
+6 words,seen,25,12.0,10.0,-2.0,88.0,88.0
+6 words,never seen,240,0.8,2.6,1.8,97.9,99.2

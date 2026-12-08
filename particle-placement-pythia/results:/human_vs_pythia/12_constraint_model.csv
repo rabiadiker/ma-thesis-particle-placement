@@ -1,0 +1,9 @@
+model,constraint,odds_ratio,ci_low,ci_high,p,importance_C_drop,rank,overlap_VIF,model_C
+A: corpus data,object length (per word),0.53,0.47,0.59,< .001,0.0626,1,1.03,0.766
+A: corpus data,definite (vs. indefinite),1.77,1.43,2.2,< .001,0.0087,3,1.01,0.766
+A: corpus data,concrete (vs. non-concrete),1.48,1.22,1.81,< .001,0.0077,4,1.17,0.766
+A: corpus data,compositional (vs. non-compositional),3.22,2.47,4.21,< .001,0.0458,2,1.16,0.766
+B: Pythia,object length (per word),0.53,0.48,0.58,< .001,0.0721,1,1.03,0.751
+B: Pythia,definite (vs. indefinite),1.65,1.33,2.05,< .001,0.0092,3,1.01,0.751
+B: Pythia,concrete (vs. non-concrete),1.4,1.09,1.8,0.008,0.0063,4,1.17,0.751
+B: Pythia,compositional (vs. non-compositional),2.68,2.09,3.42,< .001,0.0386,2,1.16,0.751
